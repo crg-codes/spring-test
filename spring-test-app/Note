@@ -1,0 +1,138 @@
+Spring Introduction:
+Spring Boot is a Java based framework build on top of Spring framework.
+
+Servlet, EJB, JSP etc.  
+
+
+Traditional App development Problems:
+i)Tight coupling 
+
+class EmailService
+{
+ 
+}
+class UserService 
+{
+ private EmailService emailService=new EmailService();
+}
+ 
+ Problems:
+ User service is tightly coupled with EmailService. 
+ If we want to change the implementation of EmailService, we need to modify UserService as well.
+ Testing is difficult because we cannot easily mock EmailService.
+ Reusing the EmailService in other parts of the application is not straightforward.
+
+ ii)Manual Object Creation and management:(IOC)
+
+ Enterprise application containing:
+  100 controllers.
+  150 services.
+  100 Repositories.
+  50 utilities.
+
+ iii)  Dependency Management: (DI)
+
+ class DatabaseConnection
+ {
+   public DatabaseConnection()
+   {
+     
+   }
+
+   public  int getValue()
+   {
+     int value=10;
+     return 10;
+   }
+ }
+
+ class UserRepository
+ {
+    
+    DatabaseConnection databaseConnection=new DatabaseConnection();
+    public void test()
+    {
+     int value=databaseConnection.getValue();
+    }
+ }
+
+ class UserService
+{
+ UserRepository userRepository=new UserRepository();
+}
+
+@Autowired
+
+Dependency Chain 
+
+iv)Complex database operation:
+  Load or configure database driver.
+  Established connection with database.
+  preparing SQL statements.
+  Executing SQL statements.
+  Processing the result set.
+  handling exceptions.
+  closing the connection.
+
+  JDBC template: Less boilerplate code for database operations. It simplifies the process of interacting with the database by handling resource management and exception handling.
+v)Transaction Management:
+  Managing transactions manually can be error-prone and complex, especially in applications with multiple database operations. Spring provides declarative transaction management, allowing developers to define transaction boundaries using annotations or XML configuration, reducing boilerplate code and improving maintainability.
+@Transactional annotation: It allows developers to specify transaction boundaries declaratively, making it easier to manage transactions without writing explicit code for transaction management.
+
+vi)Repeatative common code:Logging, Exception handling, Security, Caching, etc. are common concerns that can lead to repetitive code across different layers of the application. Spring provides support for Aspect-Oriented Programming (AOP) which allows developers to define cross-cutting concerns in a modular way, reducing code duplication and improving maintainability.
+
+AOP (Aspect-Oriented Programming): It allows developers to separate cross-cutting concerns from the main business logic, making the code cleaner and more maintainable. For example, logging can be implemented as an aspect that can be applied to multiple methods without duplicating code.
+
+Cleaner business logic and reusable common functionality.
+
+vii)Difficult web app development:
+To develop a web application, developers need to handle various aspects such as request handling, response generation, session management, and more. Spring MVC simplifies web application development by providing a robust framework for building web applications with features like request mapping, data binding, validation, and view resolution.
+
+SpringMVC is the solution to this problem. It provides a clean separation of concerns between the controller, service, and repository layers, making it easier to develop and maintain web applications.
+
+viii)Difficult to handle Exceptions
+Centralized exception handling is crucial for maintaining a consistent error response across the application. Spring provides a mechanism to handle exceptions globally using @ControllerAdvice and @ExceptionHandler annotations, allowing developers to define custom error responses and handle exceptions in a centralized manner.
+
+
+Ecommerce: Payment service
+
+SpringMVC : Web application framework that follows the Model-View-Controller (MVC) design pattern. It provides a clean separation of concerns between the controller, service, and repository layers, making it easier to develop and maintain web applications.
+
+Spring Architecture:
+
+Core Container:
+ Core: Provides the fundamental features of the Spring Framework, including dependency injection and bean lifecycle management.
+ Beans: Provides support for managing beans, including configuration, instantiation, and lifecycle management.
+ Context: Provides a way to access application objects and resources, including support for internationalization and event handling.
+ Expression Language (SpEL): Provides a powerful expression language for querying and manipulating objects at runtime.
+
+ AOP: AOP (Aspect-Oriented Programming) module provides support for aspect-oriented programming, allowing developers to define 
+ cross-cutting concerns such as logging, security, and transaction management in a modular way.
+
+ Data Access/Integration: provides support for integrating with various data access technologies, including JDBC, JPA, and Hibernate. It also provides support for transaction management and declarative data access.  
+ Web:   Provides support for building web applications, including RESTful web services and WebSocket communication. 
+ test: Provides support for testing Spring applications, including unit testing and integration testing.
+
+
+
+IOC (Inversion Of Control):
+
+DispatcherServlet
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

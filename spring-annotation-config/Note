@@ -1,0 +1,97 @@
+Annotation based configuration:
+Annotation based configuration is a way of configuring a Spring application
+using annotation instead of XML configuration files.
+
+We use annotation directly in Java classes to tell Spring how to create, manage, and
+connect beans.
+
+<beans>
+ <bean id="student1" class="com.test.Student">
+  <property name="name" value="Guvi">
+</beans>
+
+@Component
+class Student
+{
+ 
+}
+
+@Component
+class Course
+{
+ 
+}
+
+component scanning - com.test
+
+Spring can detect and create their objects automatically when component scanning is
+enabled.
+
+For example, 
+Student depends on Course
+Course depends on Trainer
+Trainer depends on DatabaseService
+
+ApplicationContext context=new AnnotaionBasedApplicationContext(AppConfig);
+
+
+Java based configuration:
+Java-based configuration provides a type safe and flexible way to configure
+application components.
+
+@Bean - Tells Spring to create and manage the returned object as a bean.
+@Autowired - Injects required dependencies automatically.
+
+One bean - dependent on - another bean
+Student - dependent on - Address 
+
+DI - Dependency Injection
+
+i)Constructor Injection
+ii)Setter Injection
+iii)Field Injection
+
+i)XML based config
+ii)Annotation based config
+iii)Java based config
+
+
+Spring Boot:(Annotation based)
+Spring boot is a layer on top of Spring framework.
+
+Spring: bean declaration, initialization, dependency injection, application configuration
+
+web app: configure the server manually
+
+Embedded Server(Tomacat Apache)
+Auto configuration
+Dependency Management - pom.xml
+
+starter dependency - 
+
+i)Spring Initializr - web tool - zip file
+ii)Using IDE
+iii)CommandLine tool
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
