@@ -1,0 +1,74 @@
+REST :REST stands for Representational State Transfer.
+
+It is an architectural style used to design web services that
+allows different application to communicate over HTTP.
+
+
+Student Management App: 
+
+i)React - frontend, Spring Boot - backend - DB
+
+Client-server communication
+
+JSON - Javascript Object Notation
+
+Server returns - Status code 
+404, 403, 402, 501
+Success - 2XX
+Failed - 3XX,4xx,5xx
+
+3XX - Redirection
+4XX - Client Side error
+5XX - Server side error
+
+
+Spring Boot REST architecture:
+
+Layered architecture
+Model/Entity
+Repository
+Service
+RestController
+
+Exception
+Configuration
+Security
+
+
+com.app - Entry point file
+
+contains sub packages
+com.app.models
+com.app.repository
+com.app.service
+com.app.controller
+
+com.test.entity
+
+Problem in bean creation
+
+HTTP Request Type
+i)GET
+ii)POST
+iii)PUT (update completely)
+iv)PATCH (update partially)
+v)DELETE
+
+resources - data, file etc
+
+
+REST client tool: Need to rest endpoints
+POSTMAN
+
+JPA: Java Persistant API (Hibernate)
+
+i)REST app SpringBoot and MySQL on Order entity
+
+
+
+
+
+
+
+
+
