@@ -1,0 +1,26 @@
+DTO: Data Transfer Object
+
+i)Hide sensitive database fields
+ii)Control request and response structures.
+iii)Apply validation rules.
+iv)Avoiding exposing internal entity structures
+v)Separating API design from database design.
+
+
+@ControllerAdvice   - MVC app
+@RestCOntrollerAdvice- REST API APP
+
+Problem with try catch in Spring Boot REST:
+i)Repeated try-catch block across controllers.
+ii)Difficult to maintain.
+iii)No consistent error messages.
+iv)Difficult to assign appropriate HTTP status codes.
+
+
+Global exception Handler:
+It is a class anotated with @ControllerAdvice  or @RestCOntrollerAdvice
+which is responsible for handling all exceptions in the app.
+
+
+
+

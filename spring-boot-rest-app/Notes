@@ -65,6 +65,103 @@ JPA: Java Persistant API (Hibernate)
 i)REST app SpringBoot and MySQL on Order entity
 
 
+Client <-> Server
+
+Request body - @RequestBody
+
+Parameters - 101, Ravi
+
+http://www.sbc.com/student?name=Ravi&class=v&roll=23
+
+Request parameters
+
+name=Ravi 
+class=v
+roll=23
+
+@RequestParam("name")
+@RequestParam("class")
+@RequestParam("roll")
+
+http://www.sbc.com/students/123/class/5/roll/23
+
+URI parameters
+123
+
+@PathVariable
+
+i)To find student data by id - URI parameter
+ii)To find student data by name - Request parameter
+
+
+Service Layer - 
+
+
+Mapping Customer - Orders
+
+1 to M
+M to 1
+
+Joining will happen automatically
+
+
+DTO: Data Transfer Object - Design Pattern
+
+Data transfer between client and server
+Client - Server 
+
+Exposing our entity to the outside world
+
+DTO classes - Request and Response
+
+StudentRequest - for sending the data
+StudentResponse - for receiving the data
+
+Conversion required
+Student - StudentRequestDTO
+student - StudentResponseDTO
+
+
+Bean Validation - Hibernate provides validation dependency
+
+Validation - Ensuring data is in correct form and order
+Client side
+Server side
+
+@Blank
+@Empty
+@Email
+
+Entity layer or on DTO
+
+Weather Info - Service Provider - backend endpoint 
+
+SQL inje
+
+
+
+android app - clients
+
+Validation fails - we have to handle to response
+
+Need - Global exception handler
+
+email - kgadlhahsds.com - Internal Server Error - 503
+
+custom error response for the end user
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
