@@ -1,0 +1,47 @@
+Dependencies:
+
+ Web, Data JPA, Mysql,Validation
+ 
+ Productivity:
+ lombok - Reduces boilerplate code - annotation @Getters,@Setter
+ devTools - Auto reload/refresh
+ SQL
+ JPQL : Java persistence Query Language 
+ Native SQL Query
+ Custom Query -
+ 
+ pagination extends JPARepository
+ CRUDrepository(No Pagination)
+ 
+ Why do we need pagination?
+ i)Reduces database workload.
+ ii)reduces network data transfer.
+ iii)Improves API response time.
+ iv)Reduces frontend rendering workload.
+ v)Makes the large datasets navigating easily. 
+ 
+ JPARepository - Pageable, Page (interfaces)
+ 
+ Dynamic query handling:
+ 
+ JPA Specification
+ 
+ Specification interface - building dynamic queries
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
