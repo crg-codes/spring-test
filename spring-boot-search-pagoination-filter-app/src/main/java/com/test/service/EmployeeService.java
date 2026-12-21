@@ -17,4 +17,8 @@ public interface EmployeeService {
 	        String department,
 	        Double minSalary,
 	        String city);
+	
+	public List<Employee> getAllSortedEmployees(
+			String sortBy,String direction
+			);
 }

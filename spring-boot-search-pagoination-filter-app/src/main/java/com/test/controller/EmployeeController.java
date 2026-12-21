@@ -109,4 +109,12 @@ public class EmployeeController {
 	        city
 	    );
 	}
+	
+	@GetMapping("/sort")
+	public List<Employee> sortEmployee(@RequestParam(defaultValue = "id")String sortBy,
+									   @RequestParam(defaultValue = "asc")String direction
+			)
+	{
+		return this.employeeService.getAllSortedEmployees(sortBy, direction);
+	}
 }

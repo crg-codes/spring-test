@@ -66,6 +66,14 @@ public class EmployeeServiceImplementation implements EmployeeService {
 
 	    return this.employeeRepository.findAll(specification);
 	}
+
+	@Override
+	public List<Employee> getAllSortedEmployees(String sortBy, String direction) {
+		Sort sort=direction.equalsIgnoreCase("desc")
+				?Sort.by(sortBy).descending():Sort.by(sortBy).ascending();
+						
+		return this.employeeRepository.findAll(sort);
+	}
 	}
 
 

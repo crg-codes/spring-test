@@ -1,0 +1,102 @@
+MongoDB:
+MongoDB is a NoSQL database.
+
+Document oriented database.
+
+Flexible JSON like format.(BOSN)
+
+Structure: tables, Collections
+Data storage: Rows, Documents
+Schema:Fixed Schema, Flexible Schema
+Relationship:Foreign key, Embedded documents/References
+Data format: Relational, BSON
+
+Why use NoSQL?
+i)Flexible data structure
+ii)Handles large volume of data
+iii)Support horizontal scaling
+iv)Real time application
+
+
+Collection :It is a group of documents.
+Document: It is an individual record in a collection.
+employee
+
+{
+
+ "_id":1,
+ "name":"Amit",
+ "department":"IT",
+ "salary":50000
+
+}
+
+{
+"_id":2,
+ "name":"Priya",
+ "department":"Finance",
+ "salary":60000,
+ "skills":["Java","MongoDB","Spring Boot"]
+
+}
+
+Monodb Community Server
+Compass - GUI
+Atlas - Mongodb cloud service(Free cluster)
+
+
+
+Embedded documents:
+
+Customer
+Address
+{	
+ "_id":"C101",
+ "name":"Amit",
+ "email":"amit@test.com",
+ "address":[{
+             "city":"Chennai",
+             "state":"Tamil Nadu",
+             "pincode":"6000001"
+           },
+           {
+             "city":"Mumbai",
+             "state":"MH",
+             "pincode":"623424"
+           }
+           ]
+
+}
+
+i)Faster data retrieval
+ii)No separate lookup is required
+iii)Convenient way for 1:1 mapping
+
+References:
+Related data stored in a separate collection.
+
+Customer
+Order
+
+{
+ "_id":"C101",
+ "name":"Amit",
+ "email":"amit@test.com",
+}
+
+{
+ "_id":"0101",
+ "customerId":"C101",
+ "totalAmount":56000
+
+}
+
+
+
+
+
+
+
+
+
+
